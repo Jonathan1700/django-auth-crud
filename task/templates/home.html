@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container mt-4">
+    <div class="card shadow-sm">
+        <div class="card-body p-5">
+            <h1 class="text-center fw-light display-3 mb-4">Django App</h1>
+            <p class="text-center text-muted">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Recusandae hic atque iusto rem voluptas reiciendis laboriosam cupiditate? Alias, nisi optio laudantium nostrum molestiae delectus harum quasi. Doloremque ipsa quis eaque esse molestias saepe. Modi vel ducimus delectus. Eum quam eveniet ratione veniam. Dolor reprehenderit reiciendis, numquam provident qui ullam, fugiat voluptatem voluptas quod deleniti doloribus eius omnis? Eaque eveniet voluptatibus odio atque. Repudiandae laudantium expedita impedit rem officiis enim harum ratione quos, tenetur facilis voluptatum odit perspiciatis provident? Animi, dicta voluptates. Dolorum voluptatibus itaque ea quod voluptates, inventore, sint possimus praesentium ab suscipit iure ipsa vero consequuntur maxime quas optio.</p>
+            <div class="d-flex justify-content-center gap-2 mt-4">
+                <a href="{% url 'signin' %}" class="btn btn-secondary">Signin</a>
+                <a href="{% url 'signup' %}" class="btn btn-dark">Signup</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
